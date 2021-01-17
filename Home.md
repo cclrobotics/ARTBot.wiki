@@ -1,5 +1,5 @@
 # BioArtBot: Open-Source SynBio Collaboration
-Welcome to the BioArtBot wiki! This is an open-source project with a vision for accessible automation tools for synthetic biology. Contributions are welcomed!
+Welcome to the BioArtBot wiki! This is an open-source project with a vision for accessible automation tools for synthetic biology. Contributions are welcomed! Read the links below to get an idea of how we all work together, and how you can get involved.
 
 * Phase 1 Vision
 * Long-Term Vision
