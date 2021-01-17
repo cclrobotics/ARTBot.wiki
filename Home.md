@@ -1,9 +1,9 @@
 # BioArtBot: Open-Source SynBio Collaboration
 Welcome to the BioArtBot wiki! This is an open-source project with a vision for accessible automation tools for synthetic biology. Contributions are welcomed! Read the links below to get an idea of how we all work together, and how you can get involved.
 
-* Phase 1 Vision
-* Long-Term Vision
-* Getting Involved
+* [Phase 1 Vision](https://github.com/cclrobotics/ARTBot/wiki/Phase-1-Vision)
+* [Long-Term Vision](https://github.com/cclrobotics/ARTBot/wiki/Long-Term-Vision)
+* [Getting Involved](https://github.com/cclrobotics/ARTBot/wiki/Getting-Involved)
 
 ## Project Goals
 BioArtBot is envisioned as an open-source “cloud lab kit” that works at the interface of microbiology, robotics, and software engineering - three core competencies of synthetic biology. The kit will use an entirely open-source stack, including open-source hardware and OpenMTA strains and plasmids. The goal is to enable broad adoption, and encourage expansion of the kit by users.
