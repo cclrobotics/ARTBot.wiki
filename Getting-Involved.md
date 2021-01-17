@@ -23,7 +23,7 @@ We track our progress with GitHub Projects. Our project board can be found [here
 ### Who To Talk To
 You can [join the community mailing list](https://groups.google.com/forum/#!forum/bioartbot/join) to ask questions via email.
 
-We also meet over video chat every week at 19:00 US/Pacific Time. The meeting is "office hours" style, so you can bring any specific issue you have, or just come to get familiar with the project and community.
+We also meet over video chat every Wednesday at 18:00 US/Pacific Time. The meeting is "office hours" style, so you can bring any specific issue you have, or just come to get familiar with the project and community.
 
 ### Contributing Code or Documents
 Fork the repository to your account, make a new branch, make your changes, then submit a pull request back to the main repository. If your changes are related to an issue, link your pull request to that issue.  
